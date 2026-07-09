@@ -38,6 +38,19 @@ plateau**, a **randomized-timing null** (p ≈ 0.002), and **Deflated Sharpe** a
 A key finding: **annual re-optimization of the moving-average length adds essentially no value
 over a fixed SMA-100.**
 
+## Figures
+
+Note how the overlay (blue) goes *flat* through 2008 and 2020 — sitting in cash while
+buy-and-hold (orange) crashes.
+
+![Equity curve](figures/fig1_equity_curve.png)
+![Drawdown](figures/fig2_drawdown.png)
+![Regime timeline](figures/fig3_regime_timeline.png)
+
+More in [`figures/`](figures/): parameter-sensitivity plateau, walk-forward (adaptive ≈ fixed),
+cross-market (India vs US), and rolling 1-year Sharpe. Regenerate all with `python figures.py`
+(requires `matplotlib`).
+
 ## Honest caveats
 
 - The **excess return over buy-and-hold is modest** and is approximately neutralized by realistic
