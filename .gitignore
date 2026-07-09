@@ -11,7 +11,9 @@ env/
 *.pkl
 *.png
 *.pdf
-!figures/*.png       # keep the published figures
+# keep the published figures
+!figures/
+!figures/*.png
 
 # OS / editors
 .DS_Store
